@@ -7,7 +7,7 @@ const visitedCountries = [
   "USA", "CHN", "SGP", "HKG", "KOR", "JPN", "NLD", "CAN", "DEU",
   "IND", "BRA", "IRL", "ISR", "MEX", "RUS", "SRB", "AUS", "COL",
   "FRA", "ITA", "NZL", "POL", "TWN", "TUR", "GBR", "UZB", "BLR",
-  "ISL",
+  "ISL", "TZA",
 ];
 
 const fallbackCoordinates = {
