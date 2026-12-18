@@ -51,7 +51,7 @@ const galleryData: { model: string; task: string; clips: GalleryClip[] }[] = [
   },
   {
     model: "Cosmos-Predict2.5-14B",
-    task: "Image-to-world · native 720p class",
+    task: "Image-to-world · 720p",
     clips: [
       { src: "/media/gallery/cosmos25/0000_a_view_of_a_star_trail_in_the_night_sky.mp4", benchmark: "VBench", score: "40.33 dB", prompt: "A view of a star trail in the night sky." },
       { src: "/media/gallery/cosmos25/0012_an_aerial_view_of_a_rocky_beach_in_indonesia.mp4", benchmark: "VBench", score: "26.19 dB", prompt: "An aerial view of a rocky beach in Indonesia." },
