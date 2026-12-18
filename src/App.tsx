@@ -11,7 +11,7 @@ export type GalleryClip = {
   src: string;
   prompt: string;
   benchmark: "VBench" | "PBench";
-  score: string;
+  score?: string;
 };
 
 const galleryData: { model: string; task: string; clips: GalleryClip[] }[] = [
@@ -57,12 +57,12 @@ const galleryData: { model: string; task: string; clips: GalleryClip[] }[] = [
       { src: "/media/gallery/cosmos25/0012_an_aerial_view_of_a_rocky_beach_in_indonesia.mp4", benchmark: "VBench", score: "26.19 dB", prompt: "An aerial view of a rocky beach in Indonesia." },
       { src: "/media/gallery/cosmos25/0019_a_butterfly_sits_on_top_of_a_purple_flower.mp4", benchmark: "VBench", score: "19.82 dB", prompt: "A butterfly sits on top of a purple flower." },
       { src: "/media/gallery/cosmos25/0020_a_yellow_and_white_jellyfish_is_floating_in_the_ocean.mp4", benchmark: "VBench", score: "22.06 dB", prompt: "A yellow and white jellyfish is floating in the ocean." },
-      { src: "/media/gallery/cosmos25/0021_a_clown_fish_hiding_in_a_purple_anemone.mp4", benchmark: "VBench", score: "selected", prompt: "A clown fish hiding in a purple anemone." },
-      { src: "/media/gallery/cosmos25/0022_a_small_bird_sits_on_a_moss_covered_branch.mp4", benchmark: "VBench", score: "selected", prompt: "A small bird sits on a moss-covered branch." },
-      { src: "/media/gallery/cosmos25/0002_common_sense_2e166ef8-062f-4b00-8fd3-e3276edc3367.mp4", benchmark: "PBench", score: "top-4", prompt: "A serene pastoral scene under a dramatic sky, with five cows grazing in a lush green field beneath a mountain range." },
-      { src: "/media/gallery/cosmos25/0009_human_122.mp4", benchmark: "PBench", score: "top-4", prompt: "Four children in brightly colored raincoats hold hands, smile, and jump together in heavy rain." },
-      { src: "/media/gallery/cosmos25/0012_common_sense_582541ff-6b89-499a-9ccc-a1eb7995adb8.mp4", benchmark: "PBench", score: "top-4", prompt: "A sleek black SUV drives down a sunlit dirt road, turns left, and subtly kicks up dust." },
-      { src: "/media/gallery/cosmos25/0014_human_269.mp4", benchmark: "PBench", score: "top-4", prompt: "An aerial view of a swimmer moving gracefully across a turquoise tiled pool." },
+      { src: "/media/gallery/cosmos25/0021_a_clown_fish_hiding_in_a_purple_anemone.mp4", benchmark: "VBench", prompt: "A clown fish hiding in a purple anemone." },
+      { src: "/media/gallery/cosmos25/0022_a_small_bird_sits_on_a_moss_covered_branch.mp4", benchmark: "VBench", prompt: "A small bird sits on a moss-covered branch." },
+      { src: "/media/gallery/cosmos25/0002_common_sense_2e166ef8-062f-4b00-8fd3-e3276edc3367.mp4", benchmark: "PBench", prompt: "A serene pastoral scene under a dramatic sky, with five cows grazing in a lush green field beneath a mountain range." },
+      { src: "/media/gallery/cosmos25/0009_human_122.mp4", benchmark: "PBench", prompt: "Four children in brightly colored raincoats hold hands, smile, and jump together in heavy rain." },
+      { src: "/media/gallery/cosmos25/0012_common_sense_582541ff-6b89-499a-9ccc-a1eb7995adb8.mp4", benchmark: "PBench", prompt: "A sleek black SUV drives down a sunlit dirt road, turns left, and subtly kicks up dust." },
+      { src: "/media/gallery/cosmos25/0014_human_269.mp4", benchmark: "PBench", prompt: "An aerial view of a swimmer moving gracefully across a turquoise tiled pool." },
     ],
   },
   {
@@ -197,7 +197,7 @@ function GalleryVideo({ clip }: { clip: GalleryClip }) {
       </div>
       <div className="clip-meta">
         <span>{clip.benchmark}</span>
-        <strong>{clip.score}</strong>
+        {clip.score && <strong>{clip.score}</strong>}
       </div>
     </article>
   );
