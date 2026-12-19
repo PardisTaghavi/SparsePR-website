@@ -28,7 +28,7 @@ img, video { max-width: 100%; }
 .hero > * { position: relative; z-index: 1; }
 .eyebrow, .section-number { color: var(--blue); font-size: 12px; font-weight: 750; letter-spacing: 0.14em; text-transform: uppercase; }
 .hero .eyebrow { color: #000; font-weight: 600; letter-spacing: .11em; }
-.hero h1 { margin: 14px 0 0; font-size: clamp(82px, 14vw, 154px); line-height: 0.88; letter-spacing: -0.075em; font-weight: 700; }
+.hero h1 { margin: 14px 0 0; font-size: clamp(62px, 10.5vw, 116px); line-height: 0.88; letter-spacing: -0.075em; font-weight: 700; }
 .hero h1 span { color: #000; }
 .hero-kicker { margin: 26px 0 24px; color: #000; font-size: clamp(21px, 2.7vw, 31px); font-weight: 450; line-height: 1.25; letter-spacing: -.025em; }
 .hero h2 { max-width: 850px; margin: 0 auto 28px; font-family: inherit; font-size: clamp(25px, 3.3vw, 39px); font-weight: 450; line-height: 1.16; letter-spacing: -0.035em; }
@@ -222,7 +222,7 @@ tbody tr:hover { background: #f8faff; }
   .page-hero { padding: 64px 0 58px; }
   .page-hero h1 { font-size: 48px; }
   .page-hero > p:last-child { font-size: 16px; }
-  .hero h1 { font-size: 74px; }
+  .hero h1 { font-size: 56px; }
   .desktop-break { display: none; }
   .tldr { align-items: flex-start; flex-direction: column; }
   .model-galleries { gap: 54px; }
