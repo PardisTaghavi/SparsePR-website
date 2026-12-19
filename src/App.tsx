@@ -306,6 +306,7 @@ function HomePage() {
           <a className="button" href={pageUrl("/results/")}>Results →</a>
           <a className="button" href="#citation">BibTeX</a>
         </div>
+        <p style={{ color: "#ff0000", fontSize: "clamp(24px, 3vw, 30px)", fontWeight: 600, margin: "20px 0 0", textAlign: "center" }}>ICLR 2027</p>
         <div className="tldr"><strong>TL;DR</strong><span>SparsePR couples executable response-aware partitions with a small set of exact probe rows to recover the residual that sparse attention leaves behind.</span></div>
       </header>
 
